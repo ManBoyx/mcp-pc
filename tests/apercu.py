@@ -13,7 +13,7 @@ try:
         if nom == "accord":
             f.lien.changer("mode", {"mode": "confirmation"})
             attendre(.3)
-            threading.Thread(target=lambda: bac.outil("start_process", {"command": "ls -la ~/Projets/raccord && git log --oneline -5"}), daemon=True).start()
+            threading.Thread(target=lambda: bac.outil("start_process", {"command": "ls -la ~/Projets/exemple && git log --oneline -5"}), daemon=True).start()
             f.aller("accueil")
         elif nom == "petit":
             f.resize(820, 560)
