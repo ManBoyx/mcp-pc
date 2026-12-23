@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Contrôle PC",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Permet à l'assistant de lire et piloter les pages web en texte (sans capture d'écran), via le serveur local mcp-pc.",
   "background": { "service_worker": "background.js", "type": "module" },
   "permissions": ["tabs", "scripting", "alarms", "activeTab"],
